@@ -1,3 +1,3 @@
 # Compatibility entry for the public import blake2b.
 from byteints import byte_at
-from argon2_impl.hash.blake2b import blake2b, blake2b_iv, blake2b_rotr, compress, g_mix, le_bytes_to_u64, le_word_from, sigma_row, u64_to_le_bytes, words_from_block
+from argon2._blake2b import blake2b, blake2b_iv, blake2b_rotr, compress, g_mix, le_bytes_to_u64, le_word_from, sigma_row, u64_to_le_bytes, words_from_block

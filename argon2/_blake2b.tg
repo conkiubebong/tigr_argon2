@@ -214,4 +214,4 @@ def blake2b(data: list[int], outlen: int) -> list[int]:
     return result
 
 # The RFC 7693 "abc" self-test that used to run here at import time now
-# lives in test_blake2b.tg (importing this module prints nothing).
+# lives in tests/test_argon2.tg (importing this module prints nothing).
