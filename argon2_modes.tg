@@ -3,10 +3,10 @@
 # Argon2 (RFC 9106; Argon2d, Argon2i and Argon2id, versions 0x10 and 0x13) as the Rust `argon2` crate 0.5.3 computes it (Argon2::default() is Argon2id, version 0x13,
 # m = 19456 KiB, t = 2, p = 1, 32-byte tag).
 #
-# Why a local implementation: E:/github/tigr-argon2 implements Argon2d only (no data-independent
+# Why a local implementation: E:/github/tigr_argon2 implements Argon2d only (no data-independent
 # addressing), builds each block in fresh lists and takes minutes for the default parameters.
 # This module keeps one flat list[u64] of 128-word blocks, works in place, and unrolls the
-# permutation. BLAKE2b comes from the tigr-argon2 module (`import blake2b`), which the golden tests
+# permutation. BLAKE2b comes from the tigr_argon2 module (`import blake2b`), which the golden tests
 # exercise through every hash below.
 #
 # The algorithm follows the crate's lib.rs line by line (initial hash, first two blocks per lane,

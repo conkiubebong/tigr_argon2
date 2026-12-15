@@ -99,10 +99,10 @@ def u64_to_le_bytes(v: u64, out: list[int]) -> None:
 # new list avoids the whole class of error.
 #
 # CONSOLIDATION (2026-12-02 cross-repo duplication audit): byte_at here was
-# byte-for-byte identical to independent copies in tigr-argon2/argon2.tg
+# byte-for-byte identical to independent copies in tigr_argon2/argon2.tg
 # (itself a hand-concatenated copy of this very file, see argon2.tg's
-# header) and tigr-yescrypt/sha256.tg. Now imported from the canonical
-# `tigr-bytesutil/byteints.tg` (via TIGR_PATH; the same-directory copy
+# header) and tigr_yescrypt/sha256.tg. Now imported from the canonical
+# `tigr_bytesutil/byteints.tg` (via TIGR_PATH; the same-directory copy
 # was deleted in the 2026-12-02 import hygiene pass).
 from byteints import byte_at
 

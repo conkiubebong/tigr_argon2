@@ -1,10 +1,10 @@
 # Argon2 self-test (moved out of argon2.tg by the 2026-12-02 import hygiene
 # pass, so that importing argon2 prints and runs nothing). Prints the
 # BLAKE2b check first, then the RFC 9106 Argon2d vector, exactly as
-# `tigr run argon2.tg` used to. Run from this directory with tigr-bytesutil
+# `tigr run argon2.tg` used to. Run from this directory with tigr_bytesutil
 # on TIGR_PATH:
 #
-#   $env:TIGR_PATH = "<new-repos>\tigr-bytesutil"
+#   $env:TIGR_PATH = "<new-repos>\tigr_bytesutil"
 #   tigr run test_argon2.tg
 
 from blake2b import blake2b

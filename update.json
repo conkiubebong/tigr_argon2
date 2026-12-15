@@ -1,6 +1,10 @@
 {
   "name": "tigr_argon2",
   "description": "Derive keys with Argon2 and compute BLAKE2b digests.",
+  "summary": "Argon2 (d/i/id) password hashing with PHC strings, Argon2 key derivation and BLAKE2b digests.",
+  "domain": "crypto",
+  "use_when": "Hash and verify passwords with Argon2 PHC strings or compute BLAKE2b; for /etc/shadow formats use tigr_crypt.",
+  "keywords": ["argon2", "argon2id", "phc", "password hash", "kdf", "blake2b", "key derivation"],
   "latest": "v0.4.0",
   "versions": {
     "v0.2.2": {
