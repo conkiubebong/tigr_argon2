@@ -4,8 +4,16 @@
   "summary": "Argon2 (d/i/id) password hashing with PHC strings, Argon2 key derivation and BLAKE2b digests.",
   "domain": "crypto",
   "use_when": "Hash and verify passwords with Argon2 PHC strings or compute BLAKE2b; for /etc/shadow formats use tigr_crypt.",
-  "keywords": ["argon2", "argon2id", "phc", "password hash", "kdf", "blake2b", "key derivation"],
-  "latest": "v0.4.0",
+  "keywords": [
+    "argon2",
+    "argon2id",
+    "phc",
+    "password hash",
+    "kdf",
+    "blake2b",
+    "key derivation"
+  ],
+  "latest": "v0.4.1",
   "versions": {
     "v0.2.2": {
       "url": "https://github.com/conkiubebong/tigr-argon2/releases/download/v0.2.2/tigr-argon2-v0.2.2.zip",
@@ -29,6 +37,14 @@
       "date": "2026-12-15",
       "dependencies": {
         "tigr_bytesutil": "v0.2.0"
+      }
+    },
+    "v0.4.1": {
+      "url": "https://github.com/conkiubebong/tigr_argon2/releases/download/v0.4.1/tigr_argon2-v0.4.1.zip",
+      "sha256": "d6f2f9be8e7833612eba8c37eee41f76e0a83eb678b4e8214eea787733150a66",
+      "date": "2026-12-15",
+      "dependencies": {
+        "tigr_bytesutil": "v0.2.1"
       }
     }
   },
