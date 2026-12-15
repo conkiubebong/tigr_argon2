@@ -1,11 +1,11 @@
-# tigr-argon2
+# tigr_argon2
 
 Argon2 password hashing (PHC strings, as the Rust `argon2` crate writes them), Argon2 key derivation and BLAKE2b for Tigr. Tested on Windows x64.
 
 ## Install
 
 ```
-daomai install tigr-argon2
+daomai install tigr_argon2
 ```
 
 ## Quick start

@@ -1,5 +1,5 @@
 {
-  "name": "tigr-argon2",
+  "name": "tigr_argon2",
   "description": "Derive keys with Argon2 and compute BLAKE2b digests.",
   "latest": "v0.3.0",
   "versions": {

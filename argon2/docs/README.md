@@ -1,4 +1,4 @@
-# tigr-argon2 documentation
+# tigr_argon2 documentation
 
 - [Password hashing](passwords.md): PHC strings, verification rules, parsing.
 - [Key derivation](derive.md): `ar_hash` and `argon2_hash`.
@@ -16,7 +16,7 @@ Build programs that use the default password cost (19456 KiB, 2 passes) natively
 
 ## Dependencies
 
-`tigr-bytesutil`.
+`tigr_bytesutil`.
 
 ## Where the code is
 

@@ -1,12 +1,12 @@
 # Module map
 
-Generated from the current .tg source tree for **tigr-argon2**.
+Generated from the current .tg source tree for **tigr_argon2**.
 
 - Distribution/import identifiers: `argon2, blake2b, argon2_modes, argon2_phc`
 
 ## Capabilities
 
-Install with `daomai install tigr-argon2`. Imports: `argon2`, `blake2b`, `argon2_modes`, `argon2_phc`. Dependencies: `tigr-bytesutil`. Verified targets: Windows x64, native release build (except `argon2_hash`, which crashes in a native build with DaoMai 0.2.7). See the [documentation](docs/README.md).
+Install with `daomai install tigr_argon2`. Imports: `argon2`, `blake2b`, `argon2_modes`, `argon2_phc`. Dependencies: `tigr_bytesutil`. Verified targets: Windows x64, native release build (except `argon2_hash`, which crashes in a native build with DaoMai 0.2.7). See the [documentation](docs/README.md).
 
 | Task | Public API | Source owner |
 | --- | --- | --- |
